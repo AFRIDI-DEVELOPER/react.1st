@@ -1,0 +1,11 @@
+
+body{
+  background-color: aqua;
+  color: black;
+}
+#first{
+font-size: 4rem;
+}
+#first:hover{
+  color:red;
+}
